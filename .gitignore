@@ -1,0 +1,42 @@
+# Build outputs
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.dylib
+
+# Executable / generated files
+proxy
+server
+client
+echo
+tiny
+proxy_cache
+proxy_sync
+
+# Logs / cache / temp
+*.log
+*.tmp
+cache/
+Cache/
+core
+core.*
+
+# OS files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
