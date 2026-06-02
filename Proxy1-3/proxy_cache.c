@@ -1,9 +1,9 @@
 //////////////////////////////////////////////////////////////////
 // File Name	: proxy_cache.c					//
-// Date		: 2021/04/09					//
+// Date		: 				//
 // OS		: Ubuntu 16.04 LTS 64bits			//
 // Author	: Kim Hayoung					//
-// Student ID	: 2017202083					//
+// Student ID	:					//
 // -----------------------------------------------------------	//
 // Title : System Programming Assignment #1-3 (proxy server)	//
 // Description : This program separate main process and  	//
